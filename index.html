@@ -570,7 +570,7 @@ R();last=sn();
 function ap(j,t){try{const o=JSON.parse(j);if(!o||!Array.isArray(o.staff)||!o.data)return 0;o.month=S.month;if(JSON.stringify(o)===JSON.stringify(S))return 1;S=o;last=sn();try{localStorage.setItem(K,JSON.stringify(S));localStorage.setItem(K+".t",t||0)}catch(e){}return 2}catch(e){return 0}}
 (async()=>{try{
 const C=window.TURNI_CFG||{};if(!C.url||!C.key||/INCOLLA/.test(C.url+C.key)){sy("solo su questo dispositivo");return}
-const U=C.url.replace(/\/+$/,"")+"/rest/v1/turni_stato",H={apikey:C.key,Authorization:"Bearer "+C.key,"Content-Type":"application/json"};
+const U=C.url.replace(/\/+$/,"")+"/rest/v1/turni_stato",H={apikey:C.key,"Content-Type":"application/json"};if(/^eyJ/.test(C.key))H.Authorization="Bearer "+C.key;
 const rd=async()=>{const r=await fetch(U+"?id=eq.stato&select=j,t",{headers:H});if(!r.ok)throw 0;const a=await r.json();return a[0]||null};
 const wr=async o=>{const r=await fetch(U,{method:"POST",headers:{...H,Prefer:"resolution=merge-duplicates,return=minimal"},body:JSON.stringify({id:"stato",j:o.j,t:o.t})});if(!r.ok)throw 0};
 ref={set:wr};
