@@ -1,0 +1,23 @@
+TURNI STAFF - come metterla online (come Tasca)
+
+1) SUPABASE (stesso progetto di Tasca)
+   - SQL Editor > New query > incolla tutto il file 01_supabase_turni.sql > Run.
+   - Project Settings > API: copia "Project URL" e la chiave "anon public".
+   - Apri config.js e sostituisci le due scritte INCOLLA-QUI... con questi due valori
+     (oppure mandameli in chat e lo faccio io).
+
+2) GITHUB
+   - Nuovo repository "turni".
+   - Add file > Upload files: carica TUTTI i file di questa cartella tranne
+     01_supabase_turni.sql e LEGGIMI.txt (index.html, config.js, manifest.json, icon-*.png).
+
+3) VERCEL
+   - Add New > Project > scegli il repository "turni" > Deploy (non cambiare nulla).
+   - Ottieni l'indirizzo, tipo turni.vercel.app.
+
+4) IPHONE
+   - Apri l'indirizzo in Safari > Condividi > Aggiungi a Home.
+   - Manda lo stesso indirizzo alla collega: stessi turni, sincronizzati ogni pochi secondi.
+
+AGGIORNAMENTI: sostituisci index.html su GitHub, Vercel ripubblica da solo.
+Se config.js e' ancora con INCOLLA-QUI..., l'app funziona ma salva solo sul telefono.
